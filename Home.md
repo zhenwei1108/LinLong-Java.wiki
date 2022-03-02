@@ -1,5 +1,5 @@
 Welcome to the LinLong-Java wiki!
-这是一个提供密码基础使用的工具包SDK。
+* 这是一个提供密码基础使用的工具包SDK。
 当前包含：
 1. 对称密钥生成。
 2. 非对称密钥生成。
